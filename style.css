@@ -61,11 +61,10 @@ main.home ~ footer, .nav:has(+ main.home) { max-width: 1040px; }
 .hero { display: grid; grid-template-columns: 1fr 360px; gap: 64px; align-items: center; padding: 32px 0 24px; }
 .hero .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: var(--shadow); margin-bottom: 24px; }
 .lead { font-size: 20px; max-width: 30em; margin: 0; }
-/* Launch notice: tinted and left-aligned with two lines of text, so it reads as information rather than a button. */
-.launch { display: inline-flex; align-items: center; gap: 14px; margin: 28px 0 0; padding: 12px 22px 12px 12px; border-radius: 16px; background: var(--acc-soft); }
-.launch-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--acc); color: var(--on-acc); flex: none; }
-.launch strong { display: block; color: var(--ink); font-size: 17px; line-height: 1.3; }
-.launch strong + span { display: block; color: var(--ink2); font-size: 15px; line-height: 1.35; }
+/* Apple's official badge, unchanged: at least 40px high, with clear space around it. */
+.store-badge { display: inline-block; margin: 28px 0 0; line-height: 0; border-radius: 10px; }
+.store-badge img { display: block; height: 54px; width: auto; }
+.store-badge:focus-visible { outline: 3px solid var(--acc); outline-offset: 4px; }
 .facts { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 16px 0 0; padding: 0; list-style: none; font-size: 15px; }
 .facts li { display: flex; align-items: center; gap: 6px; }
 .facts li::before { content: "✓"; color: var(--acc); font-weight: 700; }
